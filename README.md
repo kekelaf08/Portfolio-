@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfolio — Lafleur Akémi
 
 Portfolio professionnel statique en HTML, CSS et JavaScript.
@@ -17,3 +18,7 @@ Ouvrez `index.html` dans votre navigateur ou utilisez l’extension Live Server 
 - Liens GitHub et LinkedIn
 - Dates et établissements de formation
 - Présentations détaillées des cinq projets
+=======
+# Portfolio-
+Mon portfolio
+>>>>>>> 6188c32e5e274074d402cee3f077eb16b97b21dc
